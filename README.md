@@ -2,7 +2,7 @@
 
 An end-to-end proof of concept that uses Claude (Anthropic API) to analyse restaurant reviews by aspect and draft a personalised manager reply for every customer.
 
-Built in Google Colab for a demo South Indian café, **Kaapi Junction** (Indiranagar, Bengaluru), based on the "Build with AI" masterclass learner guide from Scaler.
+Built in Google Colab for a demo South Indian café, **Kaapi Junction** (Indiranagar, Bengaluru).
 
 ## What it does
 
@@ -77,6 +77,13 @@ More in the [screenshots](screenshots/) folder: manager replies on the site for 
 | `manager_responses.json` | Output: replies matched by `review_id`, imported back to the site |
 | `screenshots/` | Proof of results |
 
+## Test it with your own demo site and dashboard
+
+You can build your own test setup in minutes with any AI tool (vibe coding):
+
+- **Demo review site:** pick any business where customers leave feedback, such as a hotel, a café or an e-commerce store. Add reviews, export them as JSON, and import `manager_responses.json` to show each manager reply under its review.
+- **Dashboard:** a simple HTML simulator where you upload `results_class.xlsx` and see KPIs (average rating, sentiment split), bar and pie charts, and the weakest areas to fix first.
+  
 ## How to run
 
 1. Open `customer_review.ipynb` in Google Colab.
