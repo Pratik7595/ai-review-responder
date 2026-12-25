@@ -1,0 +1,170 @@
+[
+  {
+    "review_id": 1,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Positive",
+    "Ambience": "Positive",
+    "manager_response": "Thank you for your kind words about our biryani, we're delighted it was so aromatic and perfectly spiced. We're also glad our team's attentiveness made your visit feel special. We hope to welcome you back to enjoy our warm, inviting dining room again soon."
+  },
+  {
+    "review_id": 2,
+    "Overall": "Negative",
+    "Food Quality": "Negative",
+    "Service": "Negative",
+    "Ambience": "Negative",
+    "manager_response": "I'm sorry your meal was delayed by 45 minutes and arrived cold, and that our response to your complaint felt dismissive; that is not the experience we want for any guest. I'd like to personally review how your complaint was handled with our service team and how we pace kitchen timing during busy periods. Please reach out directly so we can make this right."
+  },
+  {
+    "review_id": 3,
+    "Overall": "Mixed",
+    "Food Quality": "Mixed",
+    "Service": "Mixed",
+    "Ambience": "Not mentioned",
+    "manager_response": "Thank you for your feedback, and we're glad you enjoyed the dal makhani. We're sorry the paneer tikka came out drier than it should have and that your wait was longer than expected. We're reviewing our tandoor timing and kitchen pacing to improve both, and we appreciate your kind words about our team's politeness."
+  },
+  {
+    "review_id": 4,
+    "Overall": "Negative",
+    "Food Quality": "Mixed",
+    "Service": "Negative",
+    "Ambience": "Not mentioned",
+    "manager_response": "Thank you for highlighting our gulab jamun cheesecake, which we're glad you enjoyed. We sincerely apologise that your order was delayed and arrived incorrectly, and that the manager's handling of the issue fell short of what you deserved. We are reviewing how our team resolves order errors and would welcome the chance to make this right, so please contact us directly so we can address it personally."
+  },
+  {
+    "review_id": 5,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Neutral",
+    "Ambience": "Negative",
+    "manager_response": "Thank you for sharing that the crisp dosa and hot, flavourful sambar made your visit worthwhile. We're sorry the noise level detracted from your time with us, and we are reviewing acoustic options for the dining room. We look forward to welcoming you back soon."
+  },
+  {
+    "review_id": 6,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Positive",
+    "Ambience": "Neutral",
+    "manager_response": "Thank you for your kind words about our coffee, we're glad it arrived rich, hot, and with just the right amount of froth. We also appreciate you noticing how our team happily adjusted the sugar for you, and we hope to see you back soon."
+  },
+  {
+    "review_id": 7,
+    "Overall": "Mixed",
+    "Food Quality": "Positive",
+    "Service": "Neutral",
+    "Ambience": "Negative",
+    "manager_response": "Thank you for noting how soft our set dosa was and how fresh the chutneys tasted, we're glad the food hit the mark. We're sorry the tables felt cramped during the morning rush, and we're reviewing our seating layout and rush-hour table spacing to give guests more room. We hope to welcome you back for another breakfast soon."
+  },
+  {
+    "review_id": 8,
+    "Overall": "Negative",
+    "Food Quality": "Negative",
+    "Service": "Neutral",
+    "Ambience": "Not mentioned",
+    "manager_response": "Thank you for letting us know that your dosa arrived soft by the time you picked it up and that one of the chutneys was missing from your order, as both fall short of our standards. We are sorry for this, and we are reviewing our takeaway packaging so that crisp items like dosa hold their texture during pickup and every component of your order is checked before it leaves the kitchen. We hope to welcome you back and deliver the experience you expect from us."
+  },
+  {
+    "review_id": 9,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Not Mentioned",
+    "Ambience": "Not Mentioned",
+    "manager_response": "Thank you for trying our gulab jamun cheesecake and for appreciating how well its flavours come together. We're delighted that the balance of sweetness and the light base worked so beautifully for you. We hope to welcome you back soon to try it again or explore more of our dessert menu."
+  },
+  {
+    "review_id": 10,
+    "Overall": "Mixed",
+    "Food Quality": "Positive",
+    "Service": "Negative",
+    "Ambience": "Positive",
+    "manager_response": "Thank you for noticing how quickly your food arrived and for mentioning how clean the tables were, we're glad those details stood out. We're sorry the interaction with our team felt rushed, and we'll be reinforcing with our staff the importance of unhurried, attentive table visits. We hope to welcome you back for a more relaxed experience."
+  },
+  {
+    "review_id": 11,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Neutral",
+    "Ambience": "Neutral",
+    "manager_response": "Thank you for your kind words about our fluffy bhature and well-spiced chole, and we're glad the portion met your expectations. Your suggestion about more pickle is noted, and we'll make sure our kitchen team offers a bit more with your next visit. We look forward to welcoming you back soon."
+  },
+  {
+    "review_id": 12,
+    "Overall": "Mixed",
+    "Food Quality": "Positive",
+    "Service": "Negative",
+    "Ambience": "Not mentioned",
+    "manager_response": "Thank you for noting that the flavour was good; we're glad the dishes met your expectations. We're sorry the coffee arrived lukewarm and that our delivery packaging fell short. We are reviewing our insulated packaging for delivery orders so your next coffee arrives at the right temperature."
+  },
+  {
+    "review_id": 13,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Positive",
+    "Ambience": "Not Mentioned",
+    "manager_response": "Thank you for sharing such a wonderful experience with us. We're delighted that your four different dosas arrived crisp and all at once, and we're pleased our server handled your large order with patience and accuracy. We look forward to welcoming your group back soon."
+  },
+  {
+    "review_id": 14,
+    "Overall": "Negative",
+    "Food Quality": "Negative",
+    "Service": "Positive",
+    "Ambience": "Neutral",
+    "manager_response": "Thank you for your honest feedback; we're sorry the bhature were heavy and oily and that the chole lacked its usual tang, as that falls short of the meal we want you to enjoy. We're glad our staff was friendly, and we have already asked our kitchen team to review the bhature frying process and the chole seasoning. We'd love the chance to welcome you back so you can experience the improved dishes."
+  },
+  {
+    "review_id": 15,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Not mentioned",
+    "Ambience": "Neutral",
+    "manager_response": "Thank you for sharing that the warm gulab jamun paired with vanilla ice cream made for such a satisfying dessert. We're glad the flavours hit the mark for you, and we'll keep our dessert recipes just as balanced. We hope to see you again soon for another sweet finish."
+  },
+  {
+    "review_id": 16,
+    "Overall": "Negative",
+    "Food Quality": "Neutral",
+    "Service": "Negative",
+    "Ambience": "Neutral",
+    "manager_response": "We're sorry your delivery order sat in pending status for nearly an hour before it was cancelled, and that you were unable to reach us by phone during that time. We are reviewing our order confirmation process and our phone line coverage during delivery peaks so this doesn't happen again. Please contact us directly so we can look into what went wrong and make sure you're taken care of."
+  },
+  {
+    "review_id": 17,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Neutral",
+    "Ambience": "Neutral",
+    "manager_response": "Thank you for your kind words about our cold coffee, we're glad it was smooth and not overly sweet, just as we intend. We understand it's not a traditional kaapi, so we're especially pleased it hit the spot as an afternoon pick-me-up. We look forward to welcoming you back for another refreshing cup soon."
+  },
+  {
+    "review_id": 18,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Neutral",
+    "Ambience": "Neutral",
+    "manager_response": "Thank you for your kind words about our soft idlis and crisp vada, we're glad your breakfast was dependable. We've noted your feedback that the sambar was milder than you prefer, and our kitchen team will review the spice balance. We look forward to welcoming you back and serving you a sambar that suits your taste even more."
+  },
+  {
+    "review_id": 19,
+    "Overall": "Negative",
+    "Food Quality": "Positive",
+    "Service": "Negative",
+    "Ambience": "Neutral",
+    "manager_response": "Thank you for telling us the cheesecake tasted pleasant, and we're sorry the delivery box tipped over and crushed it on the way to you. We're reviewing our packaging for desserts so they arrive intact, starting with sturdier containers and secure lids for all delivery orders. We'd love the chance to make this right, so please reach out and we'll arrange a replacement for your next visit."
+  },
+  {
+    "review_id": 20,
+    "Overall": "Positive",
+    "Food Quality": "Positive",
+    "Service": "Positive",
+    "Ambience": "Positive",
+    "manager_response": "Thank you for visiting us on Sunday morning. We're delighted that our quick service, fragrant coffee, and quiet corner gave you exactly the relaxed start you were hoping for. We look forward to welcoming you back for another peaceful morning."
+  },
+  {
+    "review_id": 21,
+    "Overall": "Negative",
+    "Food Quality": "Negative",
+    "Service": "Positive",
+    "Ambience": "Positive",
+    "manager_response": "Thank you for your honest feedback, and we're glad you enjoyed our service and ambience. We're sorry the food fell short of your expectations and that the value didn't meet what you hoped for. We'd like to review our food preparation and portion pricing with our kitchen team, and we'd welcome the chance to make it right on your next visit."
+  }
+]
